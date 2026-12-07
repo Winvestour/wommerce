@@ -23,7 +23,7 @@ The native desktop shell for [Wommerce](https://www.winvestour.com/wommerce) —
 
 <img src="assets/hero.webp" alt="" width="760">
 
-<sub>Free online store with products, orders, shipping, POS and its own mobile app.</sub>
+<sub>Online store with products, orders, shipping, POS and its own mobile app. Every plan starts with a 7-day free trial.</sub>
 
 </div>
 
@@ -41,7 +41,7 @@ This shell contains **no application logic** — it's a thin native window aroun
 
 | | | |
 |---|---|---|
-| 🆓 **E-commerce, free forever** | 🧾 **Transparent, low commission** | 📱 **Your iOS + Android app included** |
+| 🆓 **7-day free trial on every plan** | 🧾 **Transparent, low commission** | 📱 **Your iOS + Android app included** |
 | 🌐 **Multilingual content with AI** | 💳 **Card payments ready, no bank deal** | 📦 **Stock, orders, accounting — one panel** |
 
 ## Screenshots
@@ -77,11 +77,11 @@ Output installers land in `src-tauri/target/release/bundle/`.
 ## Frequently asked questions
 
 <details><summary><b>How do I build an e-commerce website?</b></summary><br>
-Create a free Wommerce account and follow the setup wizard: name your store, pick a ready-made template and add your products. No coding is required and your online store is live in minutes.
+Create your Wommerce account and follow the setup wizard: name your store, pick a ready-made template and add your products. No coding is required and your online store is live in minutes.
 </details>
 
-<details><summary><b>Can I really create a free online store?</b></summary><br>
-Yes. The Wommerce Free plan is free forever — no trial period and no credit card required. Build your store, add products and start selling; upgrade later only if you want more features.
+<details><summary><b>Can I try Wommerce for free?</b></summary><br>
+Yes. Every Wommerce plan starts with a 7-day free trial. A card is required to start, but you are not charged during the trial. Build your store, add products and see how it works before you pay anything.
 </details>
 
 <details><summary><b>Does my online store come with a mobile app?</b></summary><br>
@@ -89,11 +89,11 @@ Yes. Every Wommerce store includes a mobile app your customers can shop from. Yo
 </details>
 
 <details><summary><b>How many languages and countries can I sell in?</b></summary><br>
-Your store can be published in 33 languages and sell to 61 countries. Currency, language and shipping options adapt to each visitor's country automatically — no separate setup for international sales.
+Your store can be published in up to 33 languages, depending on your plan, and sell to 61 countries. Currency, language and shipping options adapt to each visitor's country automatically — no separate setup for international sales.
 </details>
 
 <details><summary><b>What are the fees and commission?</b></summary><br>
-The Free plan has no monthly fee; you only pay a low, transparent platform commission on completed sales. Paid plans lower that rate. Every price is published on our pricing page — no hidden fees.
+Each plan has a published monthly price, plus a low, transparent platform commission on completed sales. On the Pro plan you can take commission-free direct payments with your own Stripe account. Every price is published on the Wommerce page — no hidden fees.
 </details>
 
 <details><summary><b>Can I use my own domain name?</b></summary><br>
@@ -104,27 +104,26 @@ More answers on the [Wommerce website](https://www.winvestour.com/wommerce) and 
 
 ## More from Winvestour
 
-One free account gives you all Winvestour apps.
+One Winvestour account works across all four apps.
 
 <table><tr>
-<td align="center" width="25%"><a href="https://github.com/Winvestour/winvestour"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winvestour.png" width="48" alt=""><br><b>Winvestour</b></a><br><sub><a href="https://www.winvestour.com/winvestour">Website</a></sub></td>
-<td align="center" width="25%"><a href="https://github.com/Winvestour/wocial"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wocial.png" width="48" alt=""><br><b>Wocial</b></a><br><sub><a href="https://www.winvestour.com/wocial">Website</a></sub></td>
-<td align="center" width="25%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub><a href="https://www.winvestour.com/winfluencers">Website</a></sub></td>
-<td align="center" width="25%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub><a href="https://www.winvestour.com/wellers">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wocial"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wocial.png" width="48" alt=""><br><b>Wocial</b></a><br><sub><a href="https://www.winvestour.com/wocial">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub><a href="https://www.winvestour.com/winfluencers">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub><a href="https://www.winvestour.com/wellers">Website</a></sub></td>
 </tr></table>
 
 <div align="center">
 
-### Wommerce is free. Start today.
+### Try Wommerce free for 7 days.
 
-Creating an account and using the app is free. You only pay for the paid services you actually use.
+Creating an account is free, and every Wommerce plan starts with a 7-day free trial.
 
 <a href="https://www.winvestour.com/register"><img src="https://img.shields.io/badge/Create_a_free_account-0072CE?style=for-the-badge" alt="Create a free account" height="36"></a>&nbsp;
 <a href="https://github.com/Winvestour/wommerce/releases/latest"><img src="https://img.shields.io/badge/Download-0072CE?style=for-the-badge&logo=github&logoColor=white" alt="Download" height="36"></a>
 
 [Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
 
-[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [LinkedIn](https://www.linkedin.com/in/winvestour-llc-940a6641b/) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
+[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
 
 </div>
 
