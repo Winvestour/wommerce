@@ -1,7 +1,7 @@
 {
   "name": "wommerce-desktop",
   "private": true,
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Wommerce desktop shell (Tauri v2, remote-URL) — native window for https://www.winvestour.com/wommerce",
   "license": "MIT",
   "scripts": {
