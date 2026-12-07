@@ -1,132 +1,83 @@
-<div align="center">
-  <img src="assets/icon.png" width="96" alt="">
-</div>
+<p align="center"><img src="assets/banner.png" alt="Wommerce: your online store, with its own app." width="100%"></p>
 
-# Wommerce Desktop
+<p align="center"><a href="https://github.com/Winvestour/wommerce/releases/latest"><b>Download for Windows or Linux</b></a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=com.winvestour.commerce"><b>Google Play</b></a> &nbsp;·&nbsp; <a href="https://www.winvestour.com/wommerce"><b>Open in the browser</b></a></p>
 
-The native desktop shell for [Wommerce](https://www.winvestour.com/wommerce) — Winvestour's AI-powered e-commerce store builder. Built with [Tauri v2](https://tauri.app): a small, native window (~2 MB) that opens the live Wommerce web app.
+# Wommerce
 
-**Download the latest release:** see the [Releases](https://github.com/Winvestour/wommerce/releases) page for Windows and Linux builds.
+Wommerce builds and runs your online store. You set it up with a wizard, add your products and start taking card payments online and in your shop. Your customers get a storefront in their language and a mobile app; you manage orders from your phone or your computer.
 
-<div align="center">
+<img src="assets/how-it-works.png" alt="How Wommerce works: 1. Name your store; 2. Add your products; 3. Take payments; 4. Sell further" width="100%">
 
-<a href="https://github.com/Winvestour/wommerce/releases/latest"><img src="https://img.shields.io/github/v/release/Winvestour/wommerce?style=for-the-badge&color=0072CE&label=latest" alt="Latest release"></a>
-<a href="https://github.com/Winvestour/wommerce/releases"><img src="https://img.shields.io/github/downloads/Winvestour/wommerce/total?style=for-the-badge&color=0072CE" alt="Downloads"></a>
-<img src="https://img.shields.io/badge/platforms-Windows_%C2%B7_Linux-0072CE?style=for-the-badge" alt="Windows · Linux">
-<a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-0072CE?style=for-the-badge" alt="MIT license"></a>
+## What you get
 
-<a href="https://github.com/Winvestour/wommerce/releases/latest"><img src="https://img.shields.io/badge/Download_for_Windows-.exe_%C2%B7_.msi-0072CE?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" height="36"></a>&nbsp;
-<a href="https://github.com/Winvestour/wommerce/releases/latest"><img src="https://img.shields.io/badge/Download_for_Linux-.deb_%C2%B7_.rpm_%C2%B7_.AppImage-0072CE?style=for-the-badge&logo=linux&logoColor=white" alt="Download for Linux" height="36"></a>&nbsp;
-<a href="https://play.google.com/store/apps/details?id=com.winvestour.commerce"><img src="https://img.shields.io/badge/Google_Play-Android-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get it on Google Play" height="36"></a>
+- **Store builder** with unlimited products, variants and stock tracking.
+- **Built-in POS** for card payments in your shop, with no bank agreement or application.
+- **A mobile app for your store** on iOS and Android in every plan. Publishing it to the app stores is not included.
+- **Up to 33 storefront languages**, depending on your plan, and sales to 61 countries.
+- **Your own address:** a free name.winvestour.com subdomain, or your own domain with hosting and SSL included.
+- **Customer accounts, loyalty points, delivery zones and staff roles** in the same panel.
 
-<a href="https://www.winvestour.com/wommerce"><b>Website</b></a> · <a href="https://www.winvestour.com/register"><b>Create a free account</b></a> · <a href="https://github.com/Winvestour"><b>All Winvestour apps</b></a>
+## Pricing
 
-<img src="assets/hero.webp" alt="" width="760">
+Every Wommerce plan starts with a 7-day free trial. A card is needed to start, but you are not charged during the trial. Each plan has a monthly price plus a low platform commission on completed sales; on the Pro plan you can take commission-free payments through your own Stripe account. All prices are on the [Wommerce page](https://www.winvestour.com/wommerce).
 
-<sub>Online store with products, orders, shipping, POS and its own mobile app. Every plan starts with a 7-day free trial.</sub>
+## Download
 
-</div>
+| Platform | How to get it |
+|---|---|
+| Windows 10/11 | `.exe` or `.msi` from the [latest release](https://github.com/Winvestour/wommerce/releases/latest) |
+| Linux | `.deb`, `.rpm` or `.AppImage` from the [latest release](https://github.com/Winvestour/wommerce/releases/latest) |
+| Android | [Google Play](https://play.google.com/store/apps/details?id=com.winvestour.commerce), or the [direct APK](https://www.winvestour.com/downloads/Wommerce.apk) for devices without Play Store |
+| Any browser | [winvestour.com/wommerce](https://www.winvestour.com/wommerce), same account and data |
 
+The Windows installer is not code-signed yet, so Windows may show an "unknown publisher" prompt. It is built in the open from this repository by GitHub Actions, so you can check exactly what you install.
 
-## What this is
+## Questions
 
-This shell contains **no application logic** — it's a thin native window around `https://www.winvestour.com`. All of Wommerce's actual functionality (AI store builder, products, payments, shipping) lives on the web and is identical across platforms; this repo only ships the native wrapper (window chrome, tray behavior, auto-sizing) so Wommerce installs and feels like a real desktop app.
+<details><summary><b>Do I need to know how to code?</b></summary><br>
+No. The setup wizard asks for your store name, you pick a template and add your products. Your store is live in minutes.
+</details>
 
-- Branded title bar (frameless window, blue, drag-to-move)
-- Single-instance (opening a second time focuses the existing window)
-- Window size/position remembered between launches
-- No telemetry, no bundled secrets, no local data storage beyond what the browser session already does
+<details><summary><b>Does my store come with a mobile app?</b></summary><br>
+Yes. Every plan includes a mobile app your customers can shop from, and you can manage orders from your own phone. Publishing the app to the stores is not included.
+</details>
 
-## Highlights
+<details><summary><b>Can I use my own domain?</b></summary><br>
+Yes. Connect a domain you already own or buy one through Winvestour. Hosting and the SSL certificate are included.
+</details>
 
-| | | |
-|---|---|---|
-| 🆓 **7-day free trial on every plan** | 🧾 **Transparent, low commission** | 📱 **Your iOS + Android app included** |
-| 🌐 **Multilingual content with AI** | 💳 **Card payments ready, no bank deal** | 📦 **Stock, orders, accounting — one panel** |
+More answers on the [Wommerce page](https://www.winvestour.com/wommerce).
 
-## Screenshots
+## About this repository
 
-<div align="center">
-<img src="assets/phone-1.webp" alt="Wommerce screenshot 1" width="190">&nbsp;
-<img src="assets/phone-2.webp" alt="Wommerce screenshot 2" width="190">&nbsp;
-<img src="assets/phone-3.webp" alt="Wommerce screenshot 3" width="190">&nbsp;
-<img src="assets/phone-4.webp" alt="Wommerce screenshot 4" width="190">
-<br><br>
-<a href="https://www.winvestour.com/wommerce/screenshots">See all screenshots →</a>
-</div>
+This is the native desktop app for Wommerce: a small [Tauri v2](https://tauri.app) window, about 2 MB, that opens the live Wommerce web app. Everything Wommerce does (the store builder, products, payments and shipping) runs on the web and is the same on every platform. This repository only holds the native wrapper:
 
-## Building locally
+- a branded, frameless blue title bar
+- a single instance: opening it again focuses the open window
+- window size and position remembered between launches
+- no application logic, no telemetry, no bundled secrets
 
-Prerequisites: [Rust](https://rustup.rs) (stable, MSVC toolchain on Windows), [Node.js](https://nodejs.org) 20+, and platform build tools ([Tauri prerequisites](https://tauri.app/start/prerequisites/)).
+To build it yourself you need [Rust](https://rustup.rs), [Node.js](https://nodejs.org) 20+ and the [Tauri prerequisites](https://tauri.app/start/prerequisites/):
 
 ```bash
 npm install
 npm run tauri build
 ```
 
-Output installers land in `src-tauri/target/release/bundle/`.
-
-## Supported platforms
-
-| Platform | Format | Status |
-|---|---|---|
-| Windows 10/11 | `.exe` (NSIS), `.msi` | ✅ |
-| Linux | `.deb`, `.rpm`, `.AppImage` | ✅ (built via CI) |
-| macOS | — | Not planned |
-
-## Frequently asked questions
-
-<details><summary><b>How do I build an e-commerce website?</b></summary><br>
-Create your Wommerce account and follow the setup wizard: name your store, pick a ready-made template and add your products. No coding is required and your online store is live in minutes.
-</details>
-
-<details><summary><b>Can I try Wommerce for free?</b></summary><br>
-Yes. Every Wommerce plan starts with a 7-day free trial. A card is required to start, but you are not charged during the trial. Build your store, add products and see how it works before you pay anything.
-</details>
-
-<details><summary><b>Does my online store come with a mobile app?</b></summary><br>
-Yes. Every Wommerce store includes a mobile app your customers can shop from. You also manage orders from your own phone and can sell face to face with the built-in POS.
-</details>
-
-<details><summary><b>How many languages and countries can I sell in?</b></summary><br>
-Your store can be published in up to 33 languages, depending on your plan, and sell to 61 countries. Currency, language and shipping options adapt to each visitor's country automatically — no separate setup for international sales.
-</details>
-
-<details><summary><b>What are the fees and commission?</b></summary><br>
-Each plan has a published monthly price, plus a low, transparent platform commission on completed sales. On the Pro plan you can take commission-free direct payments with your own Stripe account. Every price is published on the Wommerce page — no hidden fees.
-</details>
-
-<details><summary><b>Can I use my own domain name?</b></summary><br>
-Yes. Connect a domain you already own, or buy a new one directly through Winvestour. Hosting and the SSL certificate are included, so you never need to rent a separate server.
-</details>
-
-More answers on the [Wommerce website](https://www.winvestour.com/wommerce) and the [Winvestour organization page](https://github.com/Winvestour).
+Installers land in `src-tauri/target/release/bundle/`. macOS builds are not planned.
 
 ## More from Winvestour
 
 One Winvestour account works across all four apps.
 
 <table><tr>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/wocial"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wocial.png" width="48" alt=""><br><b>Wocial</b></a><br><sub><a href="https://www.winvestour.com/wocial">Website</a></sub></td>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub><a href="https://www.winvestour.com/winfluencers">Website</a></sub></td>
-<td align="center" width="33%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub><a href="https://www.winvestour.com/wellers">Website</a></sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wocial"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wocial.png" width="48" alt=""><br><b>Wocial</b></a><br><sub>Social media, planned and posted.</sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/winfluencers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-winfluencers.png" width="48" alt=""><br><b>Winfluencers</b></a><br><sub>Earn from your own coupon code.</sub></td>
+<td align="center" width="33%"><a href="https://github.com/Winvestour/wellers"><img src="https://github.com/Winvestour/.github/raw/main/profile/assets/icon-wellers.png" width="48" alt=""><br><b>Wellers</b></a><br><sub>Resell and earn on every renewal.</sub></td>
 </tr></table>
 
-<div align="center">
+<p align="center"><sub>Made by <a href="https://www.winvestour.com">Winvestour LLC</a>. Keep buzzing.</sub><br><sub><a href="https://www.winvestour.com">Website</a> · <a href="https://www.winvestour.com/contact">Contact</a> · <a href="https://www.winvestour.com/privacy">Privacy</a> · <a href="https://www.winvestour.com/terms">Terms</a> · <a href="https://x.com/winvestour">X</a> · <a href="https://instagram.com/winvestour">Instagram</a> · <a href="https://www.youtube.com/@Winvestour">YouTube</a></sub></p>
 
-### Try Wommerce free for 7 days.
+## Licence
 
-Creating an account is free, and every Wommerce plan starts with a 7-day free trial.
-
-<a href="https://www.winvestour.com/register"><img src="https://img.shields.io/badge/Create_a_free_account-0072CE?style=for-the-badge" alt="Create a free account" height="36"></a>&nbsp;
-<a href="https://github.com/Winvestour/wommerce/releases/latest"><img src="https://img.shields.io/badge/Download-0072CE?style=for-the-badge&logo=github&logoColor=white" alt="Download" height="36"></a>
-
-[Website](https://www.winvestour.com) · [About](https://www.winvestour.com/about) · [Blog](https://www.winvestour.com/blog) · [Contact](https://www.winvestour.com/contact) · [Privacy](https://www.winvestour.com/privacy) · [Terms](https://www.winvestour.com/terms)
-
-[X](https://x.com/winvestour) · [Instagram](https://instagram.com/winvestour) · [YouTube](https://www.youtube.com/@Winvestour) · [info@winvestour.com](mailto:info@winvestour.com)
-
-</div>
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).
