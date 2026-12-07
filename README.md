@@ -8,6 +8,14 @@ Wommerce builds and runs your online store. You set it up with a wizard, add you
 
 <img src="assets/how-it-works.png" alt="How Wommerce works: 1. Name your store; 2. Add your products; 3. Take payments; 4. Sell further" width="100%">
 
+## A store built with Wommerce
+
+[ACME Fast Food](https://acme-fast-food.winvestour.com/en) is a demo restaurant store made with Wommerce Restaurant. These are its pages as a customer sees them; you can open the store and try it.
+
+<a href="https://acme-fast-food.winvestour.com/en"><img src="assets/store-home.webp" alt="ACME Fast Food storefront home page, built with Wommerce" width="100%"></a>
+
+<a href="https://acme-fast-food.winvestour.com/en"><img src="assets/store-menu.webp" alt="ACME Fast Food menu with categories and products, built with Wommerce" width="100%"></a>
+
 ## What you get
 
 - **Store builder** with unlimited products, variants and stock tracking.
