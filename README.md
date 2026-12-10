@@ -43,7 +43,7 @@ The Windows installer is not code-signed yet, so Windows may show an "unknown pu
 ## Questions
 
 <details><summary><b>Do I need to know how to code?</b></summary><br>
-No. The setup wizard asks for your store name, you pick a template and add your products. Your store is live in minutes.
+No. The setup wizard asks for your store name, and your store arrives set up with a ready theme, a sample category and sample products. Replace them with your own and your store is live in minutes.
 </details>
 
 <details><summary><b>Does my store come with a mobile app?</b></summary><br>
